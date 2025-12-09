@@ -296,7 +296,7 @@ dataset_type = 'NuScenesDataset'
 data_root = 'data/nuscenes/'
 file_client_args = dict(backend='disk')
 occupancy_path = 'data/nuscenes/gts'
-streetview_quality_label_path = 'data/nuScenes-Geography/streetview/quality_labels.json'
+streetview_quality_label_path = 'data/nuScenes-Geography-Data/streetview/quality_labels.json'
 
 train_pipeline = [
     dict(
